@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.sqlite*
+*.db*
+*.log
+.env*
+config.local
+founder_secret.json
+app_backup*.py
+app_before*.py
+uploads/
+.venv/
+*.pdf
+*.zip

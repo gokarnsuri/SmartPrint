@@ -1,0 +1,6 @@
+Flask
+waitress
+pypdf
+Pillow
+qrcode
+pycups

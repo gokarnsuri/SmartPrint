@@ -1,0 +1,17 @@
+[Unit]
+Description=SmartPrint web
+After=network-online.target cups.service
+Wants=network-online.target
+
+[Service]
+User=REPLACE_USER
+WorkingDirectory=/home/REPLACE_USER/SmartPrint
+ExecStart=/bin/sh start.sh web
+Restart=on-failure
+RestartSec=10
+NoNewPrivileges=yes
+PrivateTmp=yes
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target
