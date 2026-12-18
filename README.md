@@ -1,6 +1,6 @@
 # SmartPrint
 
-Print school notes from a phone while an old USB laser printer stays plugged into a Raspberry Pi. Pick individual pages from several PDFs, preview them in grayscale, add images and send one job to CUPS.
+Print stuff from a phone/laptop while an old USB laser printer stays plugged into a Raspberry Pi. Pick individual pages from several PDFs, preview them in grayscale, add images and send one job to CUPS.
 
 Built at home with a Raspberry Pi 5 and a Canon LBP2900B. The original setup printed real documents over Wi-Fi. This portable edition still needs a clean-device test.
 
